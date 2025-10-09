@@ -5,16 +5,16 @@ body {
 
 #header {
     text-align: center;
+    padding: 0;
+    margin: 0;
 }
 
 #header h1{
     color: beige;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 0;
     background-color: orange;
-    border-radius: 8px;
     box-shadow: 0 4px 8px 0 rgb(31, 27, 27);
-    background-size: auto;
-    background-attachment: fixed;
 }
 .container {
     display: flex;
@@ -57,15 +57,14 @@ body {
     flex-direction: column;
     justify-content: space-around;
     flex-wrap: wrap;
-    width: 100%;
-    padding: 20px 0;
     gap: 30px;
 }
 
 .galeri h2 {
     color: beige;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    background-color: rgb(226, 124, 0);
+    background-color: orange;
+    box-shadow: 0 4px 8px 0 rgb(31, 27, 27);
 }
 
 .kartu-aktivitas {
